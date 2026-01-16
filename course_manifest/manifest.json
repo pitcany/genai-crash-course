@@ -1,0 +1,364 @@
+{
+  "course_title": "Generative AI Crash Course (For a PhD Statistician)",
+  "course_description": "A 1-week intensive course designed for learners with a strong foundation in probability theory, optimization, linear algebra, inference, statistical modeling, and experimental design. Focuses exclusively on modern generative AI systems, architectures, tooling, and production engineering.",
+  "course_philosophy": [
+    "Assume high intelligence. No hand-holding. No introductory ML.",
+    "Tradeoffs over absolutes",
+    "Failure modes over success stories",
+    "System-level thinking over component-level knowledge",
+    "Production realities over academic ideals",
+    "Building over theory"
+  ],
+  "pages": [
+    {
+      "id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "title": "Course Overview",
+      "slug": "course-overview",
+      "parent_id": null,
+      "order": 0,
+      "type": "overview",
+      "notion_url": "https://www.notion.so/069011c7f2f74aab8571ce5f2a9da775",
+      "has_code": false,
+      "sections": [
+        "Introduction",
+        "Course Philosophy",
+        "Course Structure",
+        "Course Outline",
+        "What This Course Is Not",
+        "Prerequisites",
+        "Final Deliverables",
+        "How to Use This Course"
+      ]
+    },
+    {
+      "id": "a67cedf2-0214-4b62-b35b-4bbfec5809a2",
+      "title": "Day 1 – What GenAI Actually Is",
+      "slug": "day-01-what-genai-actually-is",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 1,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/a67cedf202144b62b35b4bbfec5809a2",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand what makes foundation models fundamentally different from traditional ML",
+        "Grasp the empirical scaling laws that drive modern LLM development",
+        "Explain emergence and why it matters for system design",
+        "Distinguish between capabilities and alignment",
+        "Inspect token-level behavior and logit distributions programmatically"
+      ],
+      "sections": [
+        "Foundation Models: A Paradigm Shift",
+        "Representation Learning",
+        "Scaling Laws",
+        "Emergence",
+        "Capabilities vs. Alignment",
+        "Why LLMs Work At All",
+        "Hands-On Lab: Inspect Token-Level Behavior",
+        "Mini-Experiment: Prompt Sensitivity",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "foundation_models",
+        "scaling_laws",
+        "emergence",
+        "alignment",
+        "token_behavior"
+      ]
+    },
+    {
+      "id": "8cfe04b3-7f6b-4351-98ad-39e6a2b59dd2",
+      "title": "Day 2 – Transformers (Deep Dive)",
+      "slug": "day-02-transformers-deep-dive",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 2,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/8cfe04b37f6b435198ad39e6a2b59dd2",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand self-attention and why it's the core of transformers",
+        "Implement multi-head attention from scratch",
+        "Explain positional encodings and their alternatives",
+        "Understand residual connections, LayerNorm, and feedforward blocks",
+        "Build a working transformer decoder in PyTorch"
+      ],
+      "sections": [
+        "The Transformer Architecture",
+        "Self-Attention: The Core Mechanism",
+        "Multi-Head Attention",
+        "Positional Encodings",
+        "Residual Connections & LayerNorm",
+        "Feedforward Networks",
+        "Hands-On Lab: Implement a Tiny Transformer",
+        "Mini-Experiment: Attention Visualization",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "transformers",
+        "self_attention",
+        "multi_head_attention",
+        "positional_encoding",
+        "architecture"
+      ]
+    },
+    {
+      "id": "4812b27c-2f57-4f63-b71a-6b9a1be20edd",
+      "title": "Day 3 – Tokenization, Embeddings & Vector Search",
+      "slug": "day-03-tokenization-embeddings-vector-search",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 3,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/4812b27c2f574f63b71a6b9a1be20edd",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand tokenization algorithms (BPE, WordPiece, Unigram)",
+        "Grasp embedding geometry and why it matters",
+        "Implement similarity metrics for semantic search",
+        "Build an approximate nearest neighbor (ANN) search system",
+        "Understand failure modes of tokenization and retrieval"
+      ],
+      "sections": [
+        "Tokenization: From Text to Tokens",
+        "Byte-Pair Encoding (BPE)",
+        "WordPiece",
+        "Unigram Language Model",
+        "Embedding Geometry",
+        "Similarity Metrics",
+        "Approximate Nearest Neighbor (ANN) Search",
+        "Hands-On Lab: Build a Semantic Search Engine",
+        "Mini-Experiment: Tokenization Comparison",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "tokenization",
+        "bpe",
+        "embeddings",
+        "vector_search",
+        "faiss",
+        "semantic_search"
+      ]
+    },
+    {
+      "id": "7f172655-0abf-464c-9102-2914b72930e9",
+      "title": "Day 4 – Training, Fine-Tuning & Alignment",
+      "slug": "day-04-training-finetuning-alignment",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 4,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/7f1726550abf464c91022914b72930e9",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand pretraining objectives and why they work",
+        "Distinguish between supervised fine-tuning (SFT), RLHF, and DPO",
+        "Implement a simplified preference optimization algorithm",
+        "Grasp reward modeling and its challenges",
+        "Understand why alignment is fundamentally hard"
+      ],
+      "sections": [
+        "The Three-Stage Training Pipeline",
+        "Stage 1: Pretraining",
+        "Stage 2: Supervised Fine-Tuning (SFT)",
+        "Stage 3: Alignment via RLHF",
+        "Direct Preference Optimization (DPO)",
+        "Why Alignment is Hard",
+        "Hands-On Lab: Simulate Preference Optimization",
+        "Mini-Experiment: Reward Model Exploits",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "pretraining",
+        "fine_tuning",
+        "sft",
+        "rlhf",
+        "dpo",
+        "alignment"
+      ]
+    },
+    {
+      "id": "3264e589-886f-44f9-857f-1ab8e6b37911",
+      "title": "Day 5 – Inference, Decoding & Prompt Programming",
+      "slug": "day-05-inference-decoding-prompt-programming",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 5,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/3264e589886f44f9857f1ab8e6b37911",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand decoding strategies and their tradeoffs",
+        "Implement temperature, top-k, and top-p sampling",
+        "Master prompt engineering principles",
+        "Build structured prompt systems with few-shot examples",
+        "Understand tool schemas and function calling"
+      ],
+      "sections": [
+        "Inference: From Logits to Text",
+        "Greedy Decoding",
+        "Temperature Sampling",
+        "Top-k Sampling",
+        "Top-p (Nucleus) Sampling",
+        "Beam Search",
+        "Prompt Engineering",
+        "Few-Shot Learning",
+        "Tool Schemas and Function Calling",
+        "Hands-On Lab: Build a Structured Prompt System",
+        "Mini-Experiment: Temperature Exploration",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "inference",
+        "decoding",
+        "sampling",
+        "prompt_engineering",
+        "few_shot",
+        "tool_calling"
+      ]
+    },
+    {
+      "id": "cbfb26ce-efa3-423f-94da-a653e446e51e",
+      "title": "Day 6 – RAG, Tools & Agents",
+      "slug": "day-06-rag-tools-agents",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 6,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/cbfb26ceefa3423f94daa653e446e51e",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand Retrieval-Augmented Generation (RAG) architecture",
+        "Implement chunking and retrieval strategies",
+        "Build a reranking pipeline",
+        "Design tool-calling systems",
+        "Implement agent loops with memory",
+        "Understand when to use RAG vs. fine-tuning"
+      ],
+      "sections": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Chunking Strategies",
+        "Retrieval Strategies",
+        "Reranking",
+        "Tool Calling",
+        "Agent Loops",
+        "Memory Systems",
+        "Hands-On Lab: Build a RAG Agent",
+        "Mini-Experiment: Chunking Strategy Comparison",
+        "Failure Modes",
+        "System Design Notes",
+        "Optional Deep Dives"
+      ],
+      "topics": [
+        "rag",
+        "retrieval",
+        "chunking",
+        "reranking",
+        "agents",
+        "memory"
+      ]
+    },
+    {
+      "id": "97ea4d9a-3382-4c96-bc3c-930deff3ee8d",
+      "title": "Day 7 – Evaluation, Deployment & Capstone",
+      "slug": "day-07-evaluation-deployment-capstone",
+      "parent_id": "069011c7-f2f7-4aab-8571-ce5f2a9da775",
+      "order": 7,
+      "type": "lesson",
+      "notion_url": "https://www.notion.so/97ea4d9a33824c96bc3c930deff3ee8d",
+      "has_code": true,
+      "learning_objectives": [
+        "Understand LLM evaluation methods (automated and human)",
+        "Implement hallucination detection",
+        "Build guardrails for safety and quality",
+        "Design cost-effective production systems",
+        "Understand caching and observability",
+        "Complete a capstone project"
+      ],
+      "sections": [
+        "The Evaluation Challenge",
+        "Automated Metrics",
+        "LLM-as-Judge",
+        "Hallucination Detection",
+        "Guardrails",
+        "Cost Control",
+        "Observability",
+        "Hands-On Lab: Production-Ready System",
+        "Capstone Project",
+        "Final Deliverables",
+        "Mastery Checklist",
+        "GenAI System Design Checklist",
+        "Common Mistakes",
+        "Reading List",
+        "30-Day Deepening Roadmap"
+      ],
+      "topics": [
+        "evaluation",
+        "hallucination",
+        "guardrails",
+        "deployment",
+        "observability",
+        "production"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "title": "Day 1 – What GenAI Actually Is",
+      "slug": "day-01-what-genai-actually-is",
+      "lessons": ["a67cedf2-0214-4b62-b35b-4bbfec5809a2"]
+    },
+    {
+      "title": "Day 2 – Transformers (Deep Dive)",
+      "slug": "day-02-transformers-deep-dive",
+      "lessons": ["8cfe04b3-7f6b-4351-98ad-39e6a2b59dd2"]
+    },
+    {
+      "title": "Day 3 – Tokenization, Embeddings & Vector Search",
+      "slug": "day-03-tokenization-embeddings-vector-search",
+      "lessons": ["4812b27c-2f57-4f63-b71a-6b9a1be20edd"]
+    },
+    {
+      "title": "Day 4 – Training, Fine-Tuning & Alignment",
+      "slug": "day-04-training-finetuning-alignment",
+      "lessons": ["7f172655-0abf-464c-9102-2914b72930e9"]
+    },
+    {
+      "title": "Day 5 – Inference, Decoding & Prompt Programming",
+      "slug": "day-05-inference-decoding-prompt-programming",
+      "lessons": ["3264e589-886f-44f9-857f-1ab8e6b37911"]
+    },
+    {
+      "title": "Day 6 – RAG, Tools & Agents",
+      "slug": "day-06-rag-tools-agents",
+      "lessons": ["cbfb26ce-efa3-423f-94da-a653e446e51e"]
+    },
+    {
+      "title": "Day 7 – Evaluation, Deployment & Capstone",
+      "slug": "day-07-evaluation-deployment-capstone",
+      "lessons": ["97ea4d9a-3382-4c96-bc3c-930deff3ee8d"]
+    }
+  ],
+  "tech_stack": {
+    "core": ["python", "pytorch", "transformers"],
+    "embeddings": ["sentence-transformers", "faiss-cpu"],
+    "utilities": ["numpy", "typer", "rich"],
+    "development": ["pytest", "ruff", "black", "ipykernel"]
+  },
+  "prerequisites": {
+    "required": [
+      "Doctorate-level understanding of statistics",
+      "Proficiency in Python",
+      "Access to compute (GPU recommended for some labs)"
+    ],
+    "recommended": [
+      "Familiarity with PyTorch or similar frameworks",
+      "Experience with APIs and distributed systems",
+      "Basic understanding of neural networks"
+    ]
+  }
+}
